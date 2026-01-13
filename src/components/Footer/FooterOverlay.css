@@ -1,0 +1,21 @@
+.app__footerOverlay {
+    position: relative;
+    width: 100%;
+    height: 100%;
+  }
+  
+  .app__footerOverlay-img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+  }
+  
+  .app__footerOverlay-black {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); /* semi-transparent black overlay */
+    z-index: 1;
+  }
+  
